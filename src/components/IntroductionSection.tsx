@@ -31,7 +31,7 @@ export function IntroductionSection({ isDark, onToggleTheme }: IntroductionSecti
           {PROFILE.introSubline}
         </p>
 
-        <div className="mt-8 flex flex-wrap items-center gap-5">
+        <div className="mt-8 flex flex-nowrap items-center gap-3.5 sm:gap-5">
           <a
             href={PROFILE.githubUrl}
             target="_blank"
@@ -56,13 +56,9 @@ export function IntroductionSection({ isDark, onToggleTheme }: IntroductionSecti
             type="button"
             onClick={onToggleTheme}
             aria-label={isDark ? 'Switch to light mint surface' : 'Switch to dark magma surface'}
-            className="inline-flex items-center gap-2 px-3 py-2 text-xs font-medium rounded-md border border-amber-600/35 dark:border-amber-400/40 text-[#52525B] dark:text-[#A1A1AA] hover:text-[#141416] dark:hover:text-[#F4F4F6] bg-white/80 dark:bg-[#14161B]/90 transition-colors duration-150 whitespace-nowrap shrink-0 shadow-sm"
+            className="inline-flex items-center justify-center gap-2 min-w-[84px] px-3 py-2 text-xs font-medium rounded-md border border-amber-600/35 dark:border-amber-400/40 text-[#52525B] dark:text-[#A1A1AA] hover:text-[#141416] dark:hover:text-[#F4F4F6] bg-white/80 dark:bg-[#14161B]/90 transition-colors duration-150 whitespace-nowrap shrink-0 shadow-sm"
           >
             {isDark ? <Sun className="w-3.5 h-3.5" aria-hidden="true" /> : <Moon className="w-3.5 h-3.5" aria-hidden="true" />}
             <span>{isDark ? 'Mint' : 'Magma'}</span>
           </button>
         </div>
-      </div>
-    </section>
-  );
-}
