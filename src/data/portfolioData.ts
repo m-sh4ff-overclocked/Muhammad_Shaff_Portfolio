@@ -52,7 +52,7 @@ const RAW_CERTIFICATES: CertificateEntry[] = [
     category: 'Dec 2026',
     credentialCode: '8QOT9TMFXMKQ',
     verifyUrl: 'https://coursera.org/verify/8QOT9TMFXMKQ',
-    imageSrc: '/assets/certificates/coursera-8QOT9TMFXMKQ.png',
+    imageSrc: './assets/certificates/coursera-8QOT9TMFXMKQ.png',
     accentHex: '#2563EB',
     takeaway:
       'Covered navigating files, permissions, piping, and bash scripts. It made the terminal feel less like a black box and more like a faster way to talk to the OS.',
@@ -65,7 +65,7 @@ const RAW_CERTIFICATES: CertificateEntry[] = [
     category: 'Nov 2026',
     credentialCode: 'KOEXSBQ3KFGA',
     verifyUrl: 'https://coursera.org/verify/KOEXSBQ3KFGA',
-    imageSrc: '/assets/certificates/coursera-KOEXSBQ3KFGA.png',
+    imageSrc: './assets/certificates/coursera-KOEXSBQ3KFGA.png',
     accentHex: '#3B82F6',
     takeaway:
       "Covered how kernels, processes, memory, and file systems hold an OS together, an operating system is mostly a referee. It decides who gets the processor, who gets memory, and who gets to touch which file. Bugs usually appear when two programs both think they're in charge.",
@@ -78,7 +78,7 @@ const RAW_CERTIFICATES: CertificateEntry[] = [
     category: 'Oct 2026',
     credentialCode: 'C3K46HP9GEWH',
     verifyUrl: 'https://coursera.org/verify/C3K46HP9GEWH',
-    imageSrc: '/assets/certificates/coursera-C3K46HP9GEWH.png',
+    imageSrc: './assets/certificates/coursera-C3K46HP9GEWH.png',
     accentHex: '#6366F1',
     takeaway:
       'Covered inspecting running processes, signals, and resource limits on Linux, showing how easily one misbehaving process can starve everything else.',
@@ -91,7 +91,7 @@ const RAW_CERTIFICATES: CertificateEntry[] = [
     category: 'Sep 2026',
     credentialCode: 'GM4RYUN313A2',
     verifyUrl: 'https://coursera.org/verify/GM4RYUN313A2',
-    imageSrc: '/assets/certificates/coursera-GM4RYUN313A2.png',
+    imageSrc: './assets/certificates/coursera-GM4RYUN313A2.png',
     accentHex: '#2563EB',
     takeaway:
       'Covered loops, conditionals, and automating repetitive file chores in bash. Short, practical, and got me out of clicking through folders by hand.',
@@ -104,7 +104,7 @@ const RAW_CERTIFICATES: CertificateEntry[] = [
     category: 'Sep 2026',
     credentialCode: 'KHSZ8BRX4TCO',
     verifyUrl: 'https://coursera.org/verify/KHSZ8BRX4TCO',
-    imageSrc: '/assets/certificates/coursera-KHSZ8BRX4TCO.png',
+    imageSrc: './assets/certificates/coursera-KHSZ8BRX4TCO.png',
     accentHex: '#3B82F6',
     takeaway:
       'Covered supervised models, training splits, and misleading metrics, stripping away the hype and showing how much depends on clean data.\nA model can score 99% and still be useless. The number matters less than what it was tested on and what mistakes cost.',
@@ -117,7 +117,7 @@ const RAW_CERTIFICATES: CertificateEntry[] = [
     category: 'Jul 2026',
     credentialCode: '923MMXT3TV31',
     verifyUrl: 'https://coursera.org/verify/923MMXT3TV31',
-    imageSrc: '/assets/certificates/coursera-923MMXT3TV31.png',
+    imageSrc: './assets/certificates/coursera-923MMXT3TV31.png',
     accentHex: '#6366F1',
     takeaway:
       'Covered multi table joins, indexing, views, and complex SQL queries, making it obvious how fast a careless query slows down once data grows.',
@@ -130,7 +130,7 @@ const RAW_CERTIFICATES: CertificateEntry[] = [
     category: 'Jul 2026',
     credentialCode: '9402579891MS',
     verifyUrl: 'https://learn.saylor.org/admin/tool/certificate/index.php?code=9402579891MS',
-    imageSrc: '/assets/certificates/saylor-9402579891MS.png',
+    imageSrc: './assets/certificates/saylor-9402579891MS.png',
     accentHex: '#10B981',
     takeaway:
       'Covered relational algebra, normalization, and transactions from scratch. Dry at times, but it explained why databases do not silently lose data mid crash.',
@@ -143,7 +143,7 @@ const RAW_CERTIFICATES: CertificateEntry[] = [
     category: 'Dec 2025',
     credentialCode: '989e5574-9e8a-4de7-9f02-0e03bba8cada',
     verifyUrl: 'https://www.credly.com/badges/989e5574-9e8a-4de7-9f02-0e03bba8cada',
-    imageSrc: '/assets/certificates/cisco-industrial-networking.png',
+    imageSrc: './assets/certificates/cisco-industrial-networking.png',
     accentHex: '#0EA5E9',
     takeaway:
       'Covered industrial Ethernet, VLANs, and IP addressing across factory hardware. Networking is not my favorite area, yet seeing how operational devices get exposed stuck with me.',
