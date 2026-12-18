@@ -55,11 +55,11 @@ export function IntroductionSection({ isDark, onToggleTheme }: IntroductionSecti
           <button
             type="button"
             onClick={onToggleTheme}
-            aria-label={isDark ? 'Switch to light paper surface' : 'Switch to dark obsidian surface'}
+            aria-label={isDark ? 'Switch to light mint surface' : 'Switch to dark magma surface'}
             className="inline-flex items-center gap-2 px-3 py-2 text-xs font-medium rounded-md border border-amber-600/35 dark:border-amber-400/40 text-[#52525B] dark:text-[#A1A1AA] hover:text-[#141416] dark:hover:text-[#F4F4F6] bg-white/80 dark:bg-[#14161B]/90 transition-colors duration-150 whitespace-nowrap shrink-0 shadow-sm"
           >
             {isDark ? <Sun className="w-3.5 h-3.5" aria-hidden="true" /> : <Moon className="w-3.5 h-3.5" aria-hidden="true" />}
-            <span>{isDark ? 'Paper' : 'Obsidian'}</span>
+            <span>{isDark ? 'Mint' : 'Magma'}</span>
           </button>
         </div>
       </div>
