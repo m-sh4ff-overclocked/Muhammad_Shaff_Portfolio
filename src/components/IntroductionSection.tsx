@@ -31,7 +31,7 @@ export function IntroductionSection({ isDark, onToggleTheme }: IntroductionSecti
           {PROFILE.introSubline}
         </p>
 
-      <div className="mt-8 flex flex-nowrap items-center gap-2.5 sm:gap-5">
+        <div className="mt-8 flex flex-nowrap items-center gap-2.5 sm:gap-5">
           <a
             href={PROFILE.githubUrl}
             target="_blank"
@@ -64,3 +64,7 @@ export function IntroductionSection({ isDark, onToggleTheme }: IntroductionSecti
             <span>{isDark ? 'Mint' : 'Magma'}</span>
           </button>
         </div>
+      </div>
+    </section>
+  );
+}
