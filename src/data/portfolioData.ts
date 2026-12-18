@@ -13,13 +13,13 @@ export const PROFILE = {
 };
 
 export const STORY_CONTENT = {
-  heading: 'About',
+  heading: 'About Me',
   paragraphs: [
-    "I take things apart to see how they work, and I usually stop when I'm either satisfied or exhausted. Mostly exhausted.",
-    "Before I touch a problem, I want to see the whole thing first. How does it fit together, and where would it break?",
-    "That habit pulled me toward two fields that look Right now I'm exploring Cybersecurity along with AI & ML. I'm early in both. I picked them because they're the two areas where I keep wanting to open things up and see what's going on inside.",
-    "I'll be honest about my weak spot too. I'm a bit of a lazy type. I can see how a solution should look faster than I'll sit down and build it, and I procrastinate more than I'd like. Getting better at actually solving problems, not just understanding them, is what I'm working on.",
-    "Even when I'm just scrolling, I end up on channels that explain how tech works under the hood. I can't really turn it off.",
+    "I'm a curious thinker & maybe sometimes a Curious Overthinker. I like to take things apart, to see how they work, and I usually stop at when I'm either satisfied or exhausted. Mostly exhausted!.",
+    "Before I touch a problem, I want to see the whole thing first. How does it fit together, and I like to think where would it break?",
+    "These habits pulled me toward two fields that I'm looking at right now. Cybersecurity along with AI & ML. I'm early in both. I picked them because they're the two areas where I keep wanting to open things up and see what's going on inside.",
+    "If I had to be honest about my cons too. I'd say I'm a bit of a lazy type. I can see how a solution should look faster than I'll sit down and build it, and I procrastinate more than I'd like. I would like to keep getting better at actually solving problems, not just understanding them, It's something I'm working on.",
+    "Even when I'm just scrolling, I end up on channels that explain how tech works under the hood. I like watching it, so can't really complain about it.",
   ],
 };
 
@@ -161,8 +161,8 @@ export const PROJECTS: ProjectEntry[] = [
     title: 'Adaptive Hybrid Sort',
     kind: 'Project',
     paragraphs: [
-      "A replication study from our algorithms course. Intro sort is a well-known method that mixes several sorting algorithms. Me and my team took three of them and tried to rebuild that idea with a trained model choosing which one to use, depending on how big and how messy the data is. We weren't designing something new. We were checking whether the idea holds up, and it mostly did.",
-      "Honestly, it wasn't a course we were excited about. We're including it because it's real work we finished, and it taught us how to test an idea instead of just trusting it.",
+      "A replication study from our algorithms course. Intro sort is a well known Algorithm that mixes several Sorting Algorithms. Me and my team took three of them and tried to rebuild that idea with a trained model choosing which one to use, depending on how big and how messy the data is. We weren't designing something new. We were checking whether the idea holds up, and it mostly did.",
+      "Honestly, it wasn't a course we were all that excited about. We're including it because it's real work we tested, and it taught us how to test an idea instead of just trusting it.",
     ],
     stack: ['Python', 'C++', 'DAA'],
     repoUrl: 'https://github.com/m-sh4ff-overclocked/AHS.git',
@@ -189,14 +189,14 @@ export const PROJECTS: ProjectEntry[] = [
     paragraphs: [
       "A demo online store where the products are AI agents instead of physical things. We built it as a team for our entrepreneurship course. You can browse agents, see what each one does, and go through a store-style flow. It works as a demo, but there's no real business behind it.",
     ],
-    stack: ['AI Agent Store Demo', 'Entrepreneurship'],
+    stack: ['JavaScript','React','AI Agent Store Demo', 'Entrepreneurship'],
     liveUrl: 'https://ai-markaz-updated.vercel.app/',
     role: 'Team Builder',
     focus: 'Storefront Flow · Agent Listings · Course Demo',
     whyBuilt:
-      'Built together as a team for an entrepreneurship class assignment to pitch and demonstrate how an online store for AI agents could look and feel.',
+      'Built together as a team for an entrepreneurship project to pitch and demonstrate how an online store for AI agents could look and work.',
     architectureNotes: [
-      'Lets visitors browse agent listings, read what each one does, and click through a store-style checkout flow.',
+      'Lets visitors browse agent listings, read what each one does, and click through a store style checkout flow.',
       'Deployed live on Vercel for class demonstration.',
       'Strictly a course demo with no real business or payment backend behind it.',
     ],
