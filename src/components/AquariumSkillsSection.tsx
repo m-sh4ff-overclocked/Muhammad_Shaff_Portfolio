@@ -910,7 +910,7 @@ export function AquariumSkillsSection({ isDark }: AquariumSkillsSectionProps) {
     pmremGenerator.dispose();
 
     const camera = new THREE.PerspectiveCamera(40, width / height, 0.1, 60);
-    camera.position.set(0, 0.85, 8.6);
+    camera.position.set(0, 0.85, window.innerWidth < 640 ? 11.5 : 8.6);
     camera.lookAt(0, -0.2, 0);
 
     // Lighting rig: volcanic red (dark) / teal green (light) aquatic contrast
